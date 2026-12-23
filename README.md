@@ -1,12 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1d3a,50:0e4a7a,100:0891b2&height=160&section=header&text=Luis%20Eduardo%20Hern%C3%A1ndez%20Morales&fontSize=34&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer&descAlignY=60&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1d3a,50:0e4a7a,100:0891b2&height=160&section=header&text=Luis%20Eduardo%20Hern%C3%A1ndez%20Morales&fontSize=34&fontColor=ffffff&fontAlignY=45" width="100%"/>
 
 <h3>@LuisHdz089</h3>
-
-<p>
-  <i>"Construyendo software que resuelve problemas reales."</i>
-</p>
 
 <div>
   <a href="https://github.com/LuisHdz089">
@@ -64,10 +60,12 @@ Actualmente soy **desarrollador web en la IEEE Computer Society – ITVER** y fo
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 
 </div>
 
-### Backend y Frontend
+### Backend, Frontend y Móvil
 
 <div align="center">
 
@@ -77,6 +75,8 @@ Actualmente soy **desarrollador web en la IEEE Computer Society – ITVER** y fo
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
 
 </div>
 
@@ -87,6 +87,8 @@ Actualmente soy **desarrollador web en la IEEE Computer Society – ITVER** y fo
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![PostGIS](https://img.shields.io/badge/PostGIS-2B5C8A?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Mapbox](https://img.shields.io/badge/Mapbox-000000?style=for-the-badge&logo=mapbox&logoColor=white)
 
 </div>
@@ -182,6 +184,41 @@ Plataforma de bajo costo para monitorear riesgos de **contaminación del agua y 
 Control de nómina con una arquitectura de base de datos robusta, **procedimientos almacenados** y **auditoría automatizada**.
 
 `SQL` `Stored Procedures` `Triggers` `Auditoría`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🐄 [AgroRegister](https://github.com/LuisHdz089/AgroRegister): Control de ganado sin internet
+
+App móvil que **reemplaza la libreta del rancho**: inventario de bovinos, equinos, ovinos y porcinos con arete SINIIGA, compras, ventas, traslados, nacimientos, vacunas e incidencias, avisos de pendientes, **padrón en Excel** y **certificado de movilización en PDF**. Funciona 100% *offline* en Android, iOS y web.
+
+`Flutter` `Dart` `SQLite` `Kotlin` `Offline-first`
+
+</td>
+<td width="50%" valign="top">
+
+### 📦 SGCC VW: Sistema de Gestión y Control de Cajas
+
+App desarrollada para **Volkswagen Veracruz** que digitaliza la recepción de cajas en almacén: **escaneo de códigos de barras** con la cámara, registro automático de fecha y hora, lista diaria con búsqueda, **reporte en PDF** listo para imprimir e historial para trazabilidad.
+
+`Flutter` `Dart` `SQLite` `Barcode Scanner` `PDF`
+
+🔒 *Repositorio privado · uso interno de Volkswagen Veracruz*
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🚌 Rutas Ulúa (UluaTracker): Transporte urbano de Veracruz en tiempo real
+
+App Android que muestra la **posición en tiempo real** y el **tiempo estimado de llegada (ETA)** de los autobuses urbanos de Veracruz en sus **69 rutas**: mapa con trazos de ida y regreso, paradas cercanas, rutas favoritas, avisos de retrasos y desvíos, y alerta de llegada **3 minutos antes** que sigue funcionando con la pantalla apagada. La flota se sincroniza mediante Firebase Realtime Database con un simulador en Python.
+
+`Kotlin` `Jetpack Compose` `MapLibre` `OpenStreetMap` `Firebase` `Python`
+
+🔒 *Repositorio privado · proyecto en equipo*
 
 </td>
 </tr>
