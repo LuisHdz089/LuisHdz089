@@ -157,7 +157,7 @@ Lenguaje con **sintaxis en español** construido con gramáticas BNF y análisis
 </td>
 <td width="50%" valign="top">
 
-### ⚙️ JERCompiler: Construcción de un compilador
+### ⚙️ [JERCompiler](https://github.com/manuelgmztorres/JERCompiler): Construcción de un compilador
 
 Diseño y construcción de un compilador aplicando **análisis léxico, sintáctico y semántico** para el procesamiento de lenguajes formales.
 
