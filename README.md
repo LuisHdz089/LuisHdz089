@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1d3a,50:0e4a7a,100:0891b2&height=160&section=header&text=Luis%20Eduardo%20Hern%C3%A1ndez%20Morales&fontSize=34&fontColor=ffffff&fontAlignY=38&desc=Backend%20%C2%B7%20Bases%20de%20Datos%20%C2%B7%20Compiladores%20%C2%B7%20GIS&descAlignY=60&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1d3a,50:0e4a7a,100:0891b2&height=160&section=header&text=Luis%20Eduardo%20Hern%C3%A1ndez%20Morales&fontSize=34&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer&descAlignY=60&descSize=16" width="100%"/>
 
 <h3>@LuisHdz089</h3>
 
@@ -19,7 +19,9 @@
     <img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white"/>
   </a>
   <img src="https://img.shields.io/badge/IEEE_Computer_Society-ITVER-00629B?style=flat-square&logo=ieee&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Team-WharfCode-0891b2?style=flat-square"/>
+  <a href="https://github.com/Wharf-Code-Solutions">
+    <img src="https://img.shields.io/badge/Team-WharfCode-0891b2?style=flat-square&logo=github&logoColor=white"/>
+  </a>
 </div>
 
 </div>
@@ -32,7 +34,7 @@
 
 Estudiante de **Ingeniería en Sistemas Computacionales** en el [Instituto Tecnológico de Veracruz (ITVER)](https://www.veracruz.tecnm.mx/), especializado en **desarrollo de software escalable**, **arquitecturas backend**, **integración de bases de datos** y **automatización de procesos**.
 
-Actualmente soy **desarrollador web en la IEEE Computer Society – ITVER** y formo parte del equipo **WharfCode**, con el que participo en competencias nacionales de innovación tecnológica como el **InnovaTecNM**. También soy **asesor académico** de programación en el programa **PARSIS**.
+Actualmente soy **desarrollador web en la IEEE Computer Society – ITVER** y formo parte del equipo **[WharfCode](https://github.com/Wharf-Code-Solutions)**, con el que participo en competencias nacionales de innovación tecnológica como el **InnovaTecNM**. También soy **asesor académico** de programación en el programa **PARSIS**.
 
 ---
 
@@ -126,7 +128,7 @@ Actualmente soy **desarrollador web en la IEEE Computer Society – ITVER** y fo
 <tr>
 <td width="50%" valign="top">
 
-### 🗺️ SIGRIV: Sistema Gestor de Reportes de Infraestructura Vial
+### 🗺️ [SIGRIV](https://github.com/Wharf-Code-Solutions/HackatecRegional): Sistema Gestor de Reportes de Infraestructura Vial
 
 Plataforma de mapeo y gestión **geoespacial** de reportes urbanos. **1er Lugar Regional** en Hackatec 2026. Fungí como enlace técnico entre los equipos de desarrollo y documentación.
 
@@ -164,7 +166,16 @@ Diseño y construcción de un compilador aplicando **análisis léxico, sintáct
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
+
+### 💧 [CENTINELA](https://github.com/Wharf-Code-Solutions/HackatecNacional): Monitoreo de la cuenca del Alto Atoyac
+
+Plataforma de bajo costo para monitorear riesgos de **contaminación del agua y derrumbes** en escuelas rurales de Puebla. Proyecto de la **etapa nacional** de Hackatec 2026, donde presenté el pitch en representación de *WharfCode*.
+
+`React` `Monitoreo Ambiental` `Sistema de Alertas`
+
+</td>
+<td width="50%" valign="top">
 
 ### 💼 [ProyectoNomina](https://github.com/LuisHdz089/ProyectoNomina): Backend corporativo de nómina
 
@@ -184,7 +195,7 @@ Control de nómina con una arquitectura de base de datos robusta, **procedimient
 
 - **Asesor Académico — Programa PARSIS (ITVER):** mentoría directa y material didáctico para **más de 10 alumnos** en *Fundamentos de Programación* y *Programación Orientada a Objetos*.
 - **Desarrollador Web — IEEE Computer Society ITVER:** desarrollo web para la rama estudiantil.
-- **WharfCode:** enlace entre desarrollo y documentación en proyectos de competencia.
+- **[WharfCode](https://github.com/Wharf-Code-Solutions):** enlace entre desarrollo y documentación en proyectos de competencia.
 
 ---
 
